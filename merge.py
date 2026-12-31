@@ -5,7 +5,9 @@ from datetime import datetime, timezone
 # Add your 10 upstream repo JSON URLs here
 SOURCES = [
     "https://repository.apptesters.org",
-    "https://starfiles.co",
+    "https://cypwn.xyz",
+    "https://yippee.rip",
+    "https://githubusercontent.com",
     "https://wuxu1.github.io/wuxu-complete-plus.json",
     "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
 ]
@@ -56,7 +58,7 @@ for url in SOURCES:
                 entry = {
                     "name": app.get("name", "Unknown App"),
                     "bundleIdentifier": bundle_id,
-                    "developerName": app.get("developerName", "FriggOS"),
+                    "developerName": app.get("developerName", "sideload."),
                     "version": version,
                     "versionDate": date,
                     "versionDescription": desc,
