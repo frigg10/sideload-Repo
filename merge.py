@@ -4,10 +4,10 @@ from datetime import datetime, timezone
 
 # Add your 10 upstream repo JSON URLs here
 SOURCES = [
-    "https://repository.apptesters.org"
-    "https://starfiles.co"
-    "https://wuxu1.github.io/wuxu-complete-plus.json"
-    "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json" 
+    "https://repository.apptesters.org",
+    "https://starfiles.co",
+    "https://wuxu1.github.io/wuxu-complete-plus.json",
+    "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/master/AltStore/apps.json",
 ]
 
 REPO_META = {
